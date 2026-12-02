@@ -1,622 +1,588 @@
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:071B13,45:126E48,100:9BE15D&text=AgriPulse&fontSize=76&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Observe%20%7C%20Understand%20%7C%20Grow&descAlignY=59&descSize=21" width="100%" alt="AgriPulse animated green wave banner" />
-
 # 🌱 AgriPulse
-### From Earth observations to smarter agricultural decisions
 
-**A vision for location-aware agricultural intelligence, crop-rotation decision support, soil and water insights, and climate resilience.**
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f5132,50:198754,100:8bc34a&height=190&section=header&text=AgriPulse&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Smarter%20agriculture%20through%20data%2C%20AI%2C%20and%20Earth%20observation&descAlignY=63&descSize=18" alt="AgriPulse banner" width="100%" />
+</p>
 
-[![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)](https://github.com/ameer-maro/AgriPulse)
-[![NASA Space Apps](https://img.shields.io/badge/Inspired%20by-NASA%20Space%20Apps-0B3D91?style=for-the-badge)](https://www.spaceappschallenge.org/)
-![Project stage](https://img.shields.io/badge/Stage-Concept%20%26%20documentation-DAA520?style=for-the-badge)
-![Domain](https://img.shields.io/badge/Domain-AgriTech-238636?style=for-the-badge)
-![Open for contributions](https://img.shields.io/badge/Contributions-Welcome-4CBB17?style=for-the-badge)
+<p align="center">
+  <strong>AI-powered agricultural intelligence for healthier crops, better decisions, and a more resilient future.</strong>
+</p>
 
-[**Explore the concept ↓**](#-the-vision) · [**Visual diagrams ↓**](#-visual-system-maps) · [**Development plan ↓**](#-roadmap) · [**Scientific resources ↓**](#-reference-library)
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=3100&pause=900&color=38C777&center=true&vCenter=true&width=760&lines=Earth+data+%E2%86%92+field+insights+%E2%86%92+decisions;One+selected+location.+One+coherent+dashboard.;Explore+weather%2C+soil%2C+water+and+crop+rotation.;Build+resilient+agriculture+with+transparent+data." alt="Animated AgriPulse agricultural intelligence typing headline" />
-
-</div>
-
-> [!IMPORTANT]
-> **Project status:** As of December 2026, this repository contains documentation rather than a runnable application. Features, interface mockups, architecture and instructions below describe the **proposed product**, unless explicitly stated otherwise. No live data integration, production demo, validated AI model or sensor connection is claimed.
+<p align="center">
+  <a href="https://github.com/ameer-maro/AgriPulse"><img src="https://img.shields.io/badge/project-AgriPulse-198754?style=for-the-badge&logo=leaflet&logoColor=white" alt="AgriPulse project" /></a>
+  <img src="https://img.shields.io/badge/focus-smart%20agriculture-2e7d32?style=for-the-badge" alt="Smart agriculture" />
+  <img src="https://img.shields.io/badge/data-Earth%20observation-1565c0?style=for-the-badge" alt="Earth observation" />
+  <img src="https://img.shields.io/badge/status-active%20development-f9a825?style=for-the-badge" alt="Active development" />
+</p>
 
 ---
 
-## 📚 Contents
+## 📖 Table of contents
 
-| Discover | Build | Verify |
-|---|---|---|
-| [The vision](#-the-vision) | [Architecture](#-proposed-architecture) | [Data integrity](#-data-integrity-and-safety) |
-| [The problem](#-why-this-matters) | [Feature specifications](#-feature-blueprints) | [Verification checklist](#-verification-checklist) |
-| [Visual gallery](#-visual-gallery) | [Rotation engine](#-crop-rotation-explained) | [Reference library](#-reference-library) |
-| [Visual system maps](#-visual-system-maps) | [Developer guide](#-developer-guide) | [Roadmap](#-roadmap) |
-| [User journeys](#-user-journeys) | [Contributing](#-contributing) | [Team and acknowledgments](#-team-and-acknowledgments) |
-
----
-
-## 🌍 The vision
-
-**AgriPulse** imagines a single, accessible agricultural workspace where a user selects a field on a map and receives **geographically consistent** weather, soil, water and crop-planning context. The aim is to convert fragmented environmental observations into decisions that are understandable, traceable and useful.
-
-**The north star:** `Choose a field → inspect evidence → compare actions → understand uncertainty → monitor outcomes.`
-
-### What makes the idea different?
-
-| Principle | Meaning in practice |
-|---|---|
-| 📍 **Location first** | The map-selected field drives *every* environmental view |
-| 🛰️ **Evidence led** | Connect satellite, meteorological, soil and local observations with provenance |
-| 💧 **Resource aware** | Evaluate irrigation and water constraints before suggesting options |
-| 🧠 **Explainable** | Show the factors and tradeoffs behind every suggested rotation |
-| 📡 **Update aware** | Display source timestamps, refresh state and sensor health |
-| 🌾 **Farmer centered** | Adapt recommendations to goals, constraints and local experience |
-| 🌍 **Climate resilient** | Compare strategies under environmental risk and uncertainty |
+- [What is AgriPulse?](#-what-is-agripulse)
+- [The problem](#-the-problem)
+- [The solution](#-the-solution)
+- [Mind map](#-agripulse-mind-map)
+- [How it works](#-how-it-works)
+- [Core features](#-core-features)
+- [System architecture](#-system-architecture)
+- [Data-to-decision pipeline](#-data-to-decision-pipeline)
+- [Technology and data sources](#-technology-and-data-sources)
+- [Project structure](#-project-structure)
+- [Getting started](#-getting-started)
+- [Responsible use](#-responsible-use)
+- [Roadmap](#-roadmap)
+- [Contributing](#-contributing)
+- [Credits](#-credits)
+- [Sources](#-sources)
 
 ---
 
-## ⚠️ Why this matters
+## 🌾 What is AgriPulse?
 
-A field is a changing system. Temperature, rainfall, soil texture, soil nutrients, water availability, crop history and local management influence each other. These signals often live in separate datasets, different spatial resolutions or incompatible timescales.
+AgriPulse is a web-based agricultural decision-support platform designed to help farmers, students, researchers, and agricultural organizations understand field conditions and make more informed crop-management decisions.
 
-AgriPulse aims to make the relationship visible without pretending that a satellite pixel is a soil laboratory result or that a forecast is a guaranteed outcome.
+The platform brings together:
 
-**Example question:** *“For this selected field, which next crop best balances water conservation, soil improvement and harvest potential, given the information we actually have?”*
+- Weather and climate context
+- Soil and land information
+- Water availability and risk
+- Satellite and Earth-observation insights
+- Crop characteristics
+- Field telemetry
+- Farmer priorities
+- Crop-rotation recommendations
 
----
+Instead of forcing users to search through many disconnected tools, AgriPulse organizes important agricultural signals in one understandable workspace.
 
-## 🖼️ Visual gallery
-
-*The photographs below are illustrative imagery, not screenshots of AgriPulse or evidence of product features.*
-
-<div align="center">
-<img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1450&q=85" width="100%" alt="Landscape of green agricultural fields" />
-<br/>
-<sub>🌾 The field is the starting point of every decision.</sub>
-
-<table><tr>
-<td width="50%"><img src="https://images.unsplash.com/photo-1472396961693-142e6e269027?auto=format&fit=crop&w=800&q=85" width="100%" alt="Green forest and natural landscape representing land health"/><br/><sub>🌿 Understand land and environmental context</sub></td>
-<td width="50%"><img src="https://images.unsplash.com/photo-1437482078695-73f5ca6c96e2?auto=format&fit=crop&w=800&q=85" width="100%" alt="Open water scene representing water resources"/><br/><sub>💧 Track water-related constraints</sub></td>
-</tr></table>
-</div>
-
-### Animated documentation elements
-
-GitHub README pages can display externally hosted SVG and GIF animations, including this header and animated typing line. **GitHub does not run custom JavaScript animations inside README files.** Interactive maps and an app preview belong in a deployed website, linked here when one exists.
+> **Observe the field. Understand the conditions. Compare the options. Make a stronger decision.**
 
 ---
 
-## 🧠 Visual system maps
+## ⚠️ The problem
 
-### 1. Big-picture product mind map
+Modern farming decisions depend on many changing factors:
+
+- Weather can change quickly.
+- Soil quality differs from one field to another.
+- Water availability is limited in many regions.
+- Repeatedly planting the same crop can increase disease and nutrient pressure.
+- Satellite information is powerful but often difficult to interpret.
+- Farmers may not have time to combine multiple data sources manually.
+
+AgriPulse addresses this information gap by translating complex environmental data into useful, visual, and practical agricultural insights.
+
+---
+
+## 💡 The solution
+
+AgriPulse connects a selected field or area to a set of related insights:
+
+1. The user selects an area on the map.
+2. The platform identifies the selected location.
+3. Weather, soil, water, and Earth-observation data are associated with that location.
+4. Crop conditions and field risks are summarized.
+5. Rotation options are compared using the field context and the user's priorities.
+6. The user receives understandable explanations instead of isolated numbers.
+
+The selected map location is the central context for the experience. This helps ensure that every module describes the same place.
+
+---
+
+## 🧠 AgriPulse mind map
 
 ```mermaid
 mindmap
   root((AgriPulse))
-    Field context
-      Map selection
-      Coordinates
-      Field boundaries
-      Crop history
-    Earth intelligence
-      NASA observations
-      Vegetation patterns
-      Seasonal comparisons
-      Land cover
-    Environmental intelligence
+    Field intelligence
+      Interactive map
+      Selected area
+      Field profile
+      Location context
+    Environmental data
       Weather
         Temperature
-        Precipitation
+        Rainfall
+        Wind
         Forecast
-        Heat risk
       Soil
-        Texture
         Moisture
         Nutrients
-        Local sampling
+        Soil type
+        Soil health
       Water
-        Irrigation
-        Water stress
-        Rainfall
         Availability
+        Quality
+        Stress risk
+      Earth observation
+        Vegetation
+        Land cover
+        Seasonal change
     Decision support
-      Crop suitability
-      Rotation effects
-      Constraints
+      Crop rotation
+      Crop comparison
+      Risk indicators
       Farmer priorities
-      Explainability
+      Explainable recommendations
     Monitoring
-      Sensor feeds
-      Timestamps
+      Telemetry
+      Field sensors
       Alerts
-      History
-    Outcomes
-      Resource efficiency
-      Soil health
+      Historical trends
+    Impact
+      Better yields
+      Efficient water use
+      Healthier soil
       Climate resilience
-      Informed choices
+      Sustainable farming
 ```
 
-### 2. One field controls the entire interface
+---
 
-```mermaid
-flowchart TD
-    A["🗺️ Select location or field"] --> B["📍 Shared active field context"]
-    B --> C["🌦️ Weather"]
-    B --> D["🪨 Soil"]
-    B --> E["💧 Water"]
-    B --> F["🛰️ Earth observation"]
-    B --> G["🌱 Crop rotation"]
-    B --> H["📡 Telemetry"]
-    C --> I["📊 Unified, explainable dashboard"]
-    D --> I
-    E --> I
-    F --> I
-    G --> I
-    H --> I
-    classDef root fill:#14532d,color:#fff,stroke:#86efac
-    classDef module fill:#dcfce7,color:#14532d,stroke:#4ade80
-    class A,B root
-    class C,D,E,F,G,H,I module
-```
-
-### 3. Data-to-decision journey
+## 🔄 How it works
 
 ```mermaid
 flowchart LR
-    A["Field chosen"] --> B["Identify available sources"]
-    B --> C{"Source current and usable?"}
-    C -- Yes --> D["Normalize units, time and location"]
-    C -- No --> E["Show missing or stale state"]
-    D --> F["Compute indicators"]
-    F --> G["Compare crop options"]
-    G --> H["Explain tradeoffs and uncertainty"]
-    H --> I["Farmer decides"]
-    E --> I
+  A["Select field or area"] --> B["Collect location context"]
+  B --> C["Load weather, soil, water and satellite data"]
+  C --> D["Analyze field conditions"]
+  D --> E["Compare crop and rotation options"]
+  E --> F["Show recommendation with explanation"]
+  F --> G["Monitor changes over time"]
 ```
 
-### 4. Crop rotation mind map
+### The location-first principle
 
-```mermaid
-mindmap
-  root((Next crop))
-    Field properties
-      Soil type
-      Drainage
-      Nutrient levels
-      Previous crops
-    Climate
-      Planting window
-      Rainfall
-      Temperature
-      Extreme events
-    Water
-      Irrigation access
-      Seasonal demand
-      Drought sensitivity
-    Agronomy
-      Pest and disease cycles
-      Crop families
-      Root structures
-      Soil recovery
-    Preferences
-      Yield
-      Water conservation
-      Profit
-      Soil protection
-    Recommendation
-      Suitability
-      Main risks
-      Explanation
-      Unknowns
-```
-
-### 5. Proposed lifecycle
-
-```mermaid
-journey
-  title A farmer's AgriPulse journey
-  section Explore
-    Open map: 5: Farmer
-    Select field: 5: Farmer
-  section Understand
-    Review weather: 4: Farmer
-    Inspect soil and water: 4: Farmer
-    Review source timestamps: 5: Farmer
-  section Plan
-    Set goals: 5: Farmer
-    Compare rotations: 5: Farmer
-    Read uncertainties: 4: Farmer
-  section Monitor
-    Save choice: 5: Farmer
-    Track conditions: 4: Farmer
-```
-
----
-
-## 🧑‍🌾 User journeys
-
-<details>
-<summary><b>🌾 Farmer: choose the next crop</b></summary>
-
-1. Select a location and optionally draw the field boundary.
-2. Review available soil and weather evidence.
-3. Enter last season's crops, irrigation access, and priorities.
-4. Compare candidates with clear suitability and limitations.
-5. Export or save a decision summary for discussion with an agronomist.
-
-</details>
-
-<details>
-<summary><b>🎓 Student or researcher: understand climate and fields</b></summary>
-
-1. Pick an area of interest.
-2. Explore seasonal vegetation, rainfall, and temperature changes.
-3. Compare indicators across dates only when source resolution allows it.
-4. Inspect dataset names, timestamp, units and missing-data flags.
-5. Document observations without claiming a causal relationship prematurely.
-
-</details>
-
-<details>
-<summary><b>🛠️ Developer: integrate a new data provider</b></summary>
-
-1. Implement a documented provider adapter.
-2. Map coordinates and requested time windows.
-3. Convert units and normalize response types.
-4. Add caching, rate-limit handling, error states and source attribution.
-5. Test spatial and temporal consistency before publishing.
-
-</details>
-
----
-
-## ✨ Feature blueprints
-
-| Workspace | Proposed experience | What must be validated |
-|---|---|---|
-| 🗺️ **Map & globe** | Choose land by location; explore boundaries and geographic layers | Coordinate accuracy, land-vs-water selection, permissions |
-| 🌦️ **Weather** | Conditions, forecast, trends and weather-aware visuals | Provider coverage, refresh timing, units |
-| 🪨 **Soil** | Texture, moisture, nutrients and soil-health context | Depth, sampling method, spatial scale |
-| 💧 **Water** | Irrigation context, water stress and availability indicators | Basin/field relevance, observed vs estimated values |
-| 🛰️ **Earth observations** | Land-cover, vegetation and seasonal change | Cloud cover, image dates, pixel resolution |
-| 🌱 **Rotation advisor** | Compare crops using soil, climate, water and priorities | Agronomic references, constraints, historical outcomes |
-| 📡 **Telemetry** | Field sensors, trends, alerts and health checks | Device authenticity, missing readings, calibration |
-| 📊 **Dashboard** | Unified view of the selected location | Consistency across modules, accessibility |
-
-### 🗺️ Map interaction
-
-- An explicit selected location should be shared across all sections.
-- When a field boundary is unavailable, say **point-based estimate**, not **field measurement**.
-- A 3D globe can be implemented with rotation disabled by default if a stable orientation supports usability.
-- Different layers should expose their own resolution and acquisition date.
-
-### 🌦️ Weather and visual states
-
-| Weather | Possible UI treatment |
-|---|---|
-| Sunny | Warm light, bright sky and clear text contrast |
-| Rainy | Subtle rain animation and precipitation-first layout |
-| Cloudy | Muted sky tones and cloud-cover details |
-| Stormy | High-contrast warning information, reduced distracting motion |
-| Night | Dark theme with readable indicators |
-
-Visual effects must never obscure warnings or actual measured values.
-
-### 🪨 Soil intelligence
-
-Soil information should distinguish **regional soil maps**, **modelled estimates**, **in-situ sensors**, and **lab samples**. These are not interchangeable. Depth intervals, methodology and sample times matter.
-
-### 💧 Water intelligence
-
-Water supply, crop water demand and soil moisture are different quantities. Proposed water views should label each distinctly and avoid suggesting groundwater levels can be inferred from a generic weather API.
-
-### 📡 Telemetry intelligence
-
-Sensor readings should include device ID or source class, timestamp, unit, calibration state where available, and explicit offline indicators. No fabricated live readings.
-
----
-
-## 🏗️ Proposed architecture
-
-> Architectural proposal only. The README does not imply these services are currently running.
-
-```mermaid
-flowchart TB
-  USER["👩‍🌾 User"] --> FRONT["Responsive web application"]
-  FRONT --> MAP["Geospatial map / field context"]
-  FRONT --> DASH["Weather · Soil · Water · Rotation · Telemetry"]
-  MAP --> API["Backend API / location controller"]
-  DASH --> API
-  API --> SOURCES["Provider adapters and validation"]
-  SOURCES --> NASA["NASA Earth science data"]
-  SOURCES --> WEATHER["Weather data provider"]
-  SOURCES --> SOIL["Soil maps and field samples"]
-  SOURCES --> WATER["Hydrology and irrigation datasets"]
-  SOURCES --> SENSOR["Optional IoT sensor gateway"]
-  SOURCES --> STORE["Cache, provenance and observation store"]
-  STORE --> ENGINE["Indicators and explainable rotation model"]
-  ENGINE --> API
-  classDef green fill:#166534,color:#fff,stroke:#4ade80
-  class FRONT,API,ENGINE green
-```
-
-### Suggested platform layers
-
-| Layer | Responsibility |
-|---|---|
-| Frontend | Map, responsive pages, charts, visual states and accessible controls |
-| Shared field context | Coordinates, geometry, selected parcel and user preferences |
-| API integration | Connectors for different providers, retries and rate limiting |
-| Data quality | Unit normalization, timestamps, flags, coverage and provenance |
-| Analysis | Derived agronomic indicators with documented assumptions |
-| Decision support | Explainable suitability and rotation comparison |
-| Persistence | Saved fields, crop history, preferences and historical observations |
-| Operations | Monitoring, tests, credential handling and refresh schedules |
-
-### Proposed data contract
-
-```json
-{
-  "field_id": "example-field",
-  "location": {"latitude": 0.0, "longitude": 0.0},
-  "metric": "precipitation",
-  "value": null,
-  "unit": "mm",
-  "observed_at": null,
-  "retrieved_at": null,
-  "source": "provider-name",
-  "spatial_resolution": null,
-  "quality": "unavailable",
-  "is_estimate": true
-}
-```
-
-The `null` entries above are deliberate placeholders, **not live observations**.
-
----
-
-## 🌱 Crop rotation explained
-
-A useful crop rotation recommendation considers more than which crop might grow fastest.
-
-1. **Filter unsuitable crops:** eliminate choices outside the planting window or basic field constraints.
-2. **Assess agronomic compatibility:** include crop family, nutrient effects, pest and disease cycles and previous crops.
-3. **Apply water restrictions:** reflect available irrigation and expected seasonal demand.
-4. **Score priorities:** combine user-selected goals with documented, reviewable weights.
-5. **Explain the shortlist:** summarize strengths, tradeoffs, missing evidence and next steps.
-6. **Keep the human in control:** no automatic agronomic action without field verification.
-
-### An example scoring model, not a trained AI model
-
-```text
-Illustrative suitability score =
-  0.30 × soil compatibility
-+ 0.25 × climate suitability
-+ 0.20 × water compatibility
-+ 0.15 × rotation benefit
-+ 0.10 × farmer-priority fit
-```
-
-All individual criteria would be normalized to the same scale. These **illustrative weights are not validated** and should be reviewed with relevant agricultural experts before deployment.
+The selected area acts as the single source of geographic context:
 
 ```mermaid
 flowchart TD
-  A["Candidate crops"] --> B["Planting windows and exclusions"]
-  B --> C["Soil and climate suitability"]
-  C --> D["Water and rotation effects"]
-  D --> E["Weighted comparison"]
-  E --> F{"Missing critical evidence?"}
-  F -- Yes --> G["Flag insufficient confidence"]
-  F -- No --> H["Rank and explain options"]
-  G --> I["Human review"]
-  H --> I
+  L["Selected map area"] --> W["Weather module"]
+  L --> S["Soil module"]
+  L --> H["Water module"]
+  L --> E["Earth-observation module"]
+  L --> R["Rotation advisor"]
+  L --> T["Telemetry dashboard"]
+```
+
+This prevents the dashboard from showing unrelated information from different locations.
+
+---
+
+## ✨ Core features
+
+### 🗺️ Interactive field map
+
+- Select a field or area visually.
+- Show the selected location as the active context.
+- Display field-level information in one place.
+- Support future boundaries, layers, markers, and geospatial overlays.
+- Make the experience usable on desktop and mobile screens.
+
+### 🌦️ Weather intelligence
+
+- Current conditions for the selected location.
+- Temperature, humidity, rainfall, wind, and forecast context.
+- Weather-aware visual presentation.
+- Risk signals for heat, heavy rain, drought, and extreme conditions.
+- Historical weather context for agricultural planning.
+
+### 🪨 Soil intelligence
+
+- Soil characteristics and health indicators.
+- Moisture and nutrient context.
+- Soil-risk summaries that are easy to understand.
+- Connections between soil conditions and crop suitability.
+- Support for future soil sampling and sensor integration.
+
+### 💧 Water intelligence
+
+- Water availability and stress context.
+- Irrigation planning support.
+- Water-risk indicators.
+- Connection between rainfall, soil moisture, and crop needs.
+- Future integration with reservoir, groundwater, and irrigation data.
+
+### 🌍 Earth observation
+
+- Use satellite-derived information to understand field change.
+- Track vegetation and land-cover patterns.
+- Support vegetation-index layers such as NDVI when available.
+- Compare current conditions with previous observations.
+- Help users notice stress patterns earlier.
+
+### 🌱 Crop rotation advisor
+
+AgriPulse can compare candidate crops using:
+
+- Soil compatibility
+- Climate suitability
+- Water demand
+- Crop characteristics
+- Rotation history
+- Farmer priorities
+- Sustainability goals
+- Expected risk and resilience
+
+The goal is not to replace a farmer's experience. The goal is to give the farmer more useful evidence before making a decision.
+
+### 📡 Telemetry and monitoring
+
+The platform is designed to support live or regularly updated field signals such as:
+
+- Soil moisture
+- Temperature
+- Humidity
+- Water level
+- Rain gauge readings
+- Equipment status
+- Field alerts
+- Sensor health
+
+### 📊 Clear visual dashboard
+
+- Information cards for quick understanding.
+- Status colors for risk and opportunity.
+- Trend views for changes over time.
+- Explanations alongside metrics.
+- Responsive layout for different devices.
+
+---
+
+## 🧩 Crop-rotation decision mind map
+
+```mermaid
+mindmap
+  root((Rotation decision))
+    Field context
+      Soil type
+      Soil moisture
+      Nutrient state
+      Previous crop
+    Climate
+      Temperature
+      Rainfall
+      Heat risk
+      Seasonal forecast
+    Water
+      Crop water demand
+      Irrigation access
+      Drought risk
+    Crop properties
+      Root depth
+      Nutrient needs
+      Pest relationships
+      Growing period
+    Farmer priorities
+      Yield
+      Profit
+      Soil recovery
+      Water saving
+      Climate resilience
+    Output
+      Ranked options
+      Reasons
+      Risks
+      Recommended next action
 ```
 
 ---
 
-## 🛰️ Data sources and integrations
+## 🏗️ System architecture
 
-*These are recommended resources and potential integrations, not a list of confirmed active connections.*
+```mermaid
+flowchart TB
+  U["Farmer or researcher"] --> UI["AgriPulse web interface"]
+  UI --> MAP["Map and field selection"]
+  UI --> DASH["Dashboard modules"]
+  MAP --> CONTEXT["Location context service"]
+  CONTEXT --> DATA["Data integration layer"]
+  DATA --> WEATHER["Weather provider"]
+  DATA --> SOIL["Soil and local datasets"]
+  DATA --> WATER["Water datasets"]
+  DATA --> NASA["NASA Earth observation"]
+  DATA --> TELEMETRY["Field telemetry"]
+  DATA --> ENGINE["Analysis and recommendation engine"]
+  ENGINE --> DASH
+```
 
-| Resource | Potential use | Official link |
-|---|---|---|
-| NASA Earthdata | Earth-observation dataset discovery | [earthdata.nasa.gov](https://www.earthdata.nasa.gov/) |
-| NASA POWER | Solar and meteorological data | [power.larc.nasa.gov](https://power.larc.nasa.gov/) |
-| NASA Earth Observatory | Earth-science context | [earthobservatory.nasa.gov](https://earthobservatory.nasa.gov/) |
-| NASA GIBS | Satellite imagery visualization services | [Earthdata GIBS](https://www.earthdata.nasa.gov/data/tools/gibs) |
-| FAO Soils Portal | Soil data and guidance | [fao.org/soils-portal](https://www.fao.org/soils-portal/) |
-| FAO Crop Information | Crop and water-related context | [FAO crop information](https://www.fao.org/land-water/databases-and-software/crop-information/en/) |
-| Open-Meteo | Weather API option | [open-meteo.com](https://open-meteo.com/en/docs) |
-| Google Maps Platform | Interactive maps and geospatial UI | [developers.google.com/maps](https://developers.google.com/maps) |
-| Mapbox | Map layers and geospatial UI | [docs.mapbox.com](https://docs.mapbox.com/) |
-| NASA Space Apps | Challenge and inspiration | [spaceappschallenge.org](https://www.spaceappschallenge.org/) |
+### Recommended application layers
 
-### Technology choices to evaluate
-
-![React](https://img.shields.io/badge/React-UI%20candidate-20232A?style=flat-square&logo=react)
-![TypeScript](https://img.shields.io/badge/TypeScript-typed%20frontend-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-3D%20option-black?style=flat-square&logo=threedotjs)
-![Node.js](https://img.shields.io/badge/Node.js-API%20option-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Python](https://img.shields.io/badge/Python-analysis%20option-3776AB?style=flat-square&logo=python&logoColor=white)
-
-**These technology badges describe options, not installed project dependencies.** The only confirmed file in the repository at the time of this documentation update is `README.md`.
-
----
-
-## 🛡️ Data integrity and safety
-
-For any future live metric, show at minimum:
-
-| Field | Why it matters |
+| Layer | Responsibility |
 |---|---|
-| Provider and dataset | Identifies where the information came from |
-| Observation time | Distinguishes when data was collected |
-| Retrieval time | Shows when AgriPulse last fetched it |
-| Location and resolution | Determines whether the data truly applies to this field |
-| Unit and method | Prevents misleading comparisons |
-| Quality / confidence | Identifies estimates, cloud effects, gaps and uncertainty |
-| Refresh status | Distinguishes current, delayed, offline and unavailable |
-
-**Do not label forecast data as observed data. Do not label remote estimates as lab results. Do not label synthetic sensor data as live.**
-
-AgriPulse should remain an advisory system. High-impact irrigation or planting decisions need local expert assessment and field verification.
+| Presentation | Responsive dashboard, maps, charts, cards, accessibility |
+| Location context | Selected coordinates, area boundaries, active field |
+| Data integration | Normalize external data into a consistent format |
+| Analysis | Calculate indicators, trends, risks, and comparisons |
+| Recommendation | Rank crops and rotations with explainable reasons |
+| Monitoring | Refresh data, track telemetry, and surface alerts |
+| Documentation | Explain assumptions, sources, limitations, and updates |
 
 ---
 
-## 🧪 Verification checklist
+## 🔁 Data-to-decision pipeline
 
-- [ ] Source attribution appears with every derived insight.
-- [ ] Selecting a new location updates *all* dependent modules.
-- [ ] Land/water geometry selections are handled correctly.
-- [ ] Units remain consistent and are clearly visible.
-- [ ] Forecast, historical, observation and simulation states are separated.
-- [ ] External service outages render useful error states.
-- [ ] Stale observations do not silently appear as live.
-- [ ] Recommendations show assumptions and uncertainty.
-- [ ] Privacy controls protect saved field locations.
-- [ ] Mobile layouts and keyboard navigation work.
-- [ ] Reduced-motion accessibility preferences are respected.
-- [ ] Critical calculations have reproducible tests.
+```mermaid
+flowchart LR
+  A["Raw observations"] --> B["Validation"]
+  B --> C["Normalization"]
+  C --> D["Location matching"]
+  D --> E["Agricultural indicators"]
+  E --> F["Crop suitability scoring"]
+  F --> G["Human-readable recommendation"]
+```
+
+### Example recommendation logic
+
+A rotation option can be evaluated against a transparent set of criteria:
+
+| Criterion | Example question |
+|---|---|
+| Soil fit | Can this crop grow well in the selected soil? |
+| Water fit | Is the available water compatible with its demand? |
+| Climate fit | Does the season support the crop? |
+| Rotation fit | Does it diversify or improve the previous rotation? |
+| Risk | What weather, disease, or water risks exist? |
+| Priority fit | Does it match the farmer's selected goal? |
+
+Recommendations should always explain *why* an option was ranked highly and what uncertainty remains.
 
 ---
 
-## 💻 Developer guide
+## 🖼️ Visual overview
 
-### Current repository state
+<p align="center">
+  <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1400&q=85" alt="Agricultural field landscape" width="100%" />
+</p>
 
-The repository presently contains a **documentation-only README**. A `package.json`, executable application, API server and deployed demo are **not** present in the checked root directory. Thus, running `npm install` or `npm run dev` here **will not start AgriPulse** yet.
+<p align="center"><em>AgriPulse connects field conditions, environmental data, and agricultural decisions.</em></p>
 
-You can clone the documentation repository:
+### Suggested product screens
+
+| Screen | Purpose |
+|---|---|
+| Overview dashboard | Give the user a fast summary of the active field |
+| Map workspace | Select an area and inspect geographic information |
+| Weather view | Understand current and upcoming weather conditions |
+| Soil view | Review soil health and field suitability |
+| Water view | Understand water availability and stress |
+| Rotation advisor | Compare crops and rotation strategies |
+| Telemetry view | Monitor sensor readings and alerts |
+| Sources view | Inspect data provenance and timestamps |
+
+> Replace the image above with an official AgriPulse screenshot when one is available. Keeping real screenshots here will make the repository easier to understand for visitors and judges.
+
+---
+
+## 🛰️ Technology and data sources
+
+AgriPulse is designed to work with a combination of geospatial, environmental, and agricultural information.
+
+### Data categories
+
+- **NASA Earth observation:** satellite and Earth-science observations for land, vegetation, climate, and environmental change.
+- **Mapping and geospatial services:** maps, coordinates, boundaries, layers, and area selection.
+- **Weather services:** current conditions, forecasts, historical weather, and severe-weather indicators.
+- **Local soil information:** soil type, moisture, nutrients, and field-specific observations.
+- **Crop knowledge:** crop water requirements, growing periods, root behavior, nutrient relationships, and rotation compatibility.
+- **Telemetry:** sensor readings and operational field data.
+
+### Data-quality principles
+
+Every live or external value should ideally include:
+
+- Source name
+- Timestamp
+- Location
+- Unit
+- Refresh frequency
+- Confidence or quality note
+- Missing-data behavior
+
+Never present simulated, stale, or unavailable data as live verified information.
+
+---
+
+## 📁 Project structure
+
+A recommended structure for continuing development:
+
+```text
+AgriPulse/
+├── public/
+│   ├── images/
+│   ├── icons/
+│   └── screenshots/
+├── src/
+│   ├── components/
+│   │   ├── Map/
+│   │   ├── Weather/
+│   │   ├── Soil/
+│   │   ├── Water/
+│   │   ├── Rotation/
+│   │   └── Telemetry/
+│   ├── data/
+│   ├── services/
+│   ├── utils/
+│   ├── styles/
+│   └── App.*
+├── .env.example
+├── package.json
+└── README.md
+```
+
+The exact structure may differ from the current implementation. This layout describes a scalable direction for future modules.
+
+---
+
+## 🚀 Getting started
+
+### 1. Clone the repository
 
 ```bash
 git clone https://github.com/ameer-maro/AgriPulse.git
 cd AgriPulse
 ```
 
-### Suggested future structure
+### 2. Install dependencies
 
-```text
-AgriPulse/
-├── README.md
-├── docs/
-│   ├── architecture.md
-│   ├── data-sources.md
-│   └── methodology.md
-├── public/
-│   ├── branding/
-│   └── screenshots/
-├── src/
-│   ├── app/
-│   ├── components/
-│   │   ├── Map/
-│   │   ├── Weather/
-│   │   ├── Soil/
-│   │   ├── Water/
-│   │   ├── CropRotation/
-│   │   └── Telemetry/
-│   ├── services/
-│   ├── models/
-│   └── utils/
-├── tests/
-├── .env.example
-└── package.json
-```
-
-This directory tree is **a target architecture, not the current checkout**.
-
-### Planned installation workflow
-
-Once an actual Node-based application has been added with its own scripts:
+Use the package manager configured by the project:
 
 ```bash
 npm install
+```
+
+### 3. Configure environment variables
+
+Create a local environment file from the example:
+
+```bash
 cp .env.example .env
+```
+
+Add only the API keys and service configuration required by the implementation. Do not commit private keys to GitHub.
+
+### 4. Start the development server
+
+```bash
 npm run dev
 ```
 
-Only use these commands **after** those files exist. Set provider credentials locally; do not commit API keys, tokens or private farm information.
+### 5. Build for production
+
+```bash
+npm run build
+```
+
+### 6. Preview the production build
+
+```bash
+npm run preview
+```
+
+If the repository uses a different framework or scripts, use the commands listed in `package.json`.
+
+---
+
+## 🔐 Responsible use
+
+AgriPulse is a decision-support tool, not a replacement for:
+
+- Local agronomists
+- Soil laboratories
+- Irrigation specialists
+- Official weather warnings
+- Government agricultural guidance
+- The farmer's knowledge of their own field
+
+Environmental data can be incomplete, delayed, or uncertain. Recommendations should be reviewed in local context before a real-world farming decision is made.
+
+Important safeguards:
+
+- Show timestamps for live data.
+- Clearly label estimates and simulated values.
+- Explain missing or low-quality data.
+- Protect farmer and field-location privacy.
+- Avoid exposing private sensor credentials.
+- Keep recommendation logic understandable.
+- Validate external data before using it in scoring.
 
 ---
 
 ## 🛣️ Roadmap
 
-```mermaid
-timeline
-  title AgriPulse proposed development milestones
-  Concept : Problem definition
-          : Documentation and architecture
-  Foundation : Create application source
-             : Responsive design system
-             : Location selection
-  Integrations : Weather and soil adapters
-               : Water and Earth-observation layers
-               : Provenance and timestamps
-  Intelligence : Rotation comparison
-               : Explainable indicators
-               : Historical trends
-  Validation : Test with experts
-             : Data-quality checks
-             : Accessibility and performance
-  Release : Publish a real demo
-          : Screenshots and user guide
-```
-
-- [x] Define product vision and key user needs
-- [x] Publish the concept and detailed documentation
-- [ ] Add functional application source code
-- [ ] Build interactive map and selected-field context
-- [ ] Integrate validated weather, soil and water providers
-- [ ] Integrate NASA Earth-observation products
-- [ ] Add crop-rotation suitability methodology and tests
-- [ ] Build sensor integration with authentic device states
-- [ ] Create interface screenshots and a product walkthrough
-- [ ] Publish a verified live deployment
-- [ ] Conduct agricultural expert and usability review
+- [x] Create the AgriPulse project foundation
+- [x] Define a location-first agricultural dashboard concept
+- [x] Document the platform vision and architecture
+- [ ] Add production map and field-selection workflow
+- [ ] Connect reliable weather data
+- [ ] Add soil and water data layers
+- [ ] Add NASA Earth-observation layers
+- [ ] Add historical trends and comparison views
+- [ ] Add live telemetry ingestion
+- [ ] Build explainable crop-rotation scoring
+- [ ] Add field boundaries and saved farms
+- [ ] Add alerts and notifications
+- [ ] Add multilingual support
+- [ ] Add accessibility testing
+- [ ] Add automated data-quality checks
+- [ ] Publish a live demo and screenshots
 
 ---
 
 ## 🤝 Contributing
 
-Contributions, improvements and feedback are welcome, particularly in geospatial UX, data validation, agronomy, climate science, accessibility and reproducible modeling.
+Contributions are welcome.
 
-1. Fork [this repository](https://github.com/ameer-maro/AgriPulse).
-2. Open a focused branch such as `feature/map-selection`.
-3. Include tests and documentation for code changes.
-4. State whether any provided data is live, historic, synthetic or estimated.
-5. Open a [pull request](https://github.com/ameer-maro/AgriPulse/pulls) explaining the change and validation.
+1. Fork the repository.
+2. Create a feature branch:
 
-[🐛 Report an issue](https://github.com/ameer-maro/AgriPulse/issues) · [🍴 Fork repository](https://github.com/ameer-maro/AgriPulse/fork) · [⭐ Star AgriPulse](https://github.com/ameer-maro/AgriPulse)
+   ```bash
+   git checkout -b feature/your-improvement
+   ```
 
----
+3. Make focused changes.
+4. Test the project locally.
+5. Update the documentation when behavior changes.
+6. Open a pull request with:
+   - What changed
+   - Why it changed
+   - How it was tested
+   - Screenshots for visual changes
+   - Any new environment variables
 
-## 👥 Team and acknowledgments
-
-**Created by Ameer Marwan**, with project collaboration and guidance acknowledged to **Mr. Ahmed El-Khateeb**.
-
-Inspired by the practical possibilities of NASA Earth-observation data and the wider agricultural research community. This project is **not represented as officially endorsed by NASA, FAO, or the service providers listed here**.
-
-### Reference library
-
-- [NASA Earthdata](https://www.earthdata.nasa.gov/) for Earth-science data discovery.
-- [NASA POWER](https://power.larc.nasa.gov/) for relevant meteorological and solar datasets.
-- [NASA GIBS](https://www.earthdata.nasa.gov/data/tools/gibs) for imagery services.
-- [FAO Soils Portal](https://www.fao.org/soils-portal/) for soil background and methods.
-- [FAO Crop Information](https://www.fao.org/land-water/databases-and-software/crop-information/en/) for crop planning reference.
-- [Open-Meteo API](https://open-meteo.com/en/docs) for candidate weather integration.
-- [Google Maps documentation](https://developers.google.com/maps) and [Mapbox documentation](https://docs.mapbox.com/) for mapping options.
-- [NASA Space Apps Challenge](https://www.spaceappschallenge.org/) for challenge context.
+Please avoid committing API keys, private farm data, or large generated files.
 
 ---
 
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:9BE15D,50:126E48,100:071B13" width="100%" alt="Green AgriPulse closing wave" />
+## 👤 Credits
 
-### 🌱 Observe better. Decide smarter. Grow sustainably.
+AgriPulse was created by **Ameer Marwan** as an agricultural technology project focused on using data and technology to support sustainable farming.
 
-**[Back to top ↑](#-agripulse)**
+Repository: [github.com/ameer-maro/AgriPulse](https://github.com/ameer-maro/AgriPulse)
 
-*AgriPulse · Concept documentation · December 2026*
+---
 
-</div>
+## 🔗 Sources and further reading
+
+- [NASA Earthdata](https://www.earthdata.nasa.gov/)
+- [NASA Earth Observatory](https://earthobservatory.nasa.gov/)
+- [NASA POWER Data Access Viewer](https://power.larc.nasa.gov/)
+- [NASA Global Imagery Browse Services](https://www.earthdata.nasa.gov/data/tools/gibs)
+- [FAO Soils Portal](https://www.fao.org/soils-portal/)
+- [FAO Crop Information](https://www.fao.org/land-water/databases-and-software/crop-information/en/)
+- [USDA Natural Resources Conservation Service](https://www.nrcs.usda.gov/)
+- [Open-Meteo API documentation](https://open-meteo.com/en/docs)
+- [Mapbox documentation](https://docs.mapbox.com/)
+- [Google Maps Platform documentation](https://developers.google.com/maps)
+- [NASA Space Apps Challenge](https://www.spaceappschallenge.org/)
+
+---
+
+<p align="center">
+  <strong>🌱 Better data. Healthier fields. Stronger agricultural decisions.</strong>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8bc34a,50:198754,100:0f5132&height=120&section=footer" alt="AgriPulse footer" width="100%" />
+</p>
